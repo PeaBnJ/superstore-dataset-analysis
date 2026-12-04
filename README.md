@@ -8,7 +8,7 @@ This project is an end-to-end Business Intelligence fun project using **Microsof
 
 Interactive Power BI dashboard containing sales performance, profitability metrics, monthly trends, product categories, and regional analysis.
 
-![[dashboard.png]]
+![alt text](http://github.com/PeaBnJ/superstore-dataset-analysis/blob/main/retail-sales-analysis/screenshots/dashboard.png)
 
 ---
 
