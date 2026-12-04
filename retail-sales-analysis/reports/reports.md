@@ -171,7 +171,8 @@ Transactions were classified into five discount groups:
 The interactive Power BI dashboard provides an overview of retail sales and profitability.
 
 **Dashboard screenshot:**
-![[dashboard.png]]
+![Power BI Dashboard](https://raw.githubusercontent.com/PeaBnJ/superstore-dataset-analysis/main/retail-sales-analysis/screenshots/dashboard.png)
+
 ### 5.2 Dashboard Components
 
 |Component|Purpose|
@@ -197,7 +198,8 @@ Additional visualizations were developed to investigate profitability in greater
 - Profit by Discount Level and Category clustered column chart.
 
 **Profitability analysis screenshot:**
-![[profitabilityanalysis.png]]
+![Profitability analysis](https://raw.githubusercontent.com/PeaBnJ/superstore-dataset-analysis/main/retail-sales-analysis/screenshots/profitabilityanalysis.png)
+
 
 ---
 ## 6. Business Analysis and Findings
